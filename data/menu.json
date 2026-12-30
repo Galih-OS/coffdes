@@ -1,0 +1,142 @@
+[
+    {
+        "id": "M-261230-C572BB",
+        "name": "Signature Coffee - 250 ml",
+        "category": "Minuman",
+        "price": 15000,
+        "active": true
+    },
+    {
+        "id": "M-261230-01E99A",
+        "name": "Signature Coffee - 500 ml",
+        "category": "Minuman",
+        "price": 30000,
+        "active": true
+    },
+    {
+        "id": "M-261230-88718D",
+        "name": "Salted Caramel - 250 ml",
+        "category": "Minuman",
+        "price": 15000,
+        "active": true
+    },
+    {
+        "id": "M-261230-043561",
+        "name": "Salted Caramel - 500 ml",
+        "category": "Minuman",
+        "price": 30000,
+        "active": true
+    },
+    {
+        "id": "M-261230-DCB0EF",
+        "name": "Hazelnut Coffe Latte - 250 ml",
+        "category": "Minuman",
+        "price": 18000,
+        "active": true
+    },
+    {
+        "id": "M-261230-E61C42",
+        "name": "Hazelnut Coffe Latte - 500 ml",
+        "category": "Minuman",
+        "price": 36000,
+        "active": true
+    },
+    {
+        "id": "M-261230-6F6652",
+        "name": "Mocha Latte - 250 ml",
+        "category": "Minuman",
+        "price": 18000,
+        "active": true
+    },
+    {
+        "id": "M-261230-7B46A8",
+        "name": "Mocha Latte - 500 ml",
+        "category": "Minuman",
+        "price": 36000,
+        "active": true
+    },
+    {
+        "id": "M-261230-E11DBE",
+        "name": "Roasted Milk Tea - 250 ml",
+        "category": "Minuman",
+        "price": 15000,
+        "active": true
+    },
+    {
+        "id": "M-261230-FDC72E",
+        "name": "Roasted Milk Tea - 500 ml",
+        "category": "Minuman",
+        "price": 30000,
+        "active": true
+    },
+    {
+        "id": "M-261230-0F8629",
+        "name": "Chocolate - 250 ml",
+        "category": "Minuman",
+        "price": 15000,
+        "active": true
+    },
+    {
+        "id": "M-261230-AB396A",
+        "name": "Chocolate - 500 ml",
+        "category": "Minuman",
+        "price": 30000,
+        "active": true
+    },
+    {
+        "id": "M-261230-967C4D",
+        "name": "Choco Hazelnut - 250 ml",
+        "category": "Minuman",
+        "price": 17000,
+        "active": true
+    },
+    {
+        "id": "M-261230-417919",
+        "name": "Choco Hazelnut - 500 ml",
+        "category": "Minuman",
+        "price": 34000,
+        "active": true
+    },
+    {
+        "id": "M-261230-0EBE1E",
+        "name": "Honey Lime - 250 ml",
+        "category": "Minuman",
+        "price": 15000,
+        "active": true
+    },
+    {
+        "id": "M-261230-9F9CF7",
+        "name": "Honey Lime - 500 ml",
+        "category": "Minuman",
+        "price": 30000,
+        "active": true
+    },
+    {
+        "id": "M-261230-63950B",
+        "name": "Matcha Latte - 250 ml",
+        "category": "Minuman",
+        "price": 19000,
+        "active": true
+    },
+    {
+        "id": "M-261230-AAFA1C",
+        "name": "Matcha Latte - 500 ml",
+        "category": "Minuman",
+        "price": 38000,
+        "active": true
+    },
+    {
+        "id": "M-261230-96201E",
+        "name": "Matcha Aren Latte - 250 ml",
+        "category": "Minuman",
+        "price": 19000,
+        "active": true
+    },
+    {
+        "id": "M-261230-41C523",
+        "name": "Matcha Aren Latte - 500 ml",
+        "category": "Minuman",
+        "price": 38000,
+        "active": true
+    }
+]

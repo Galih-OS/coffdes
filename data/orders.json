@@ -1,0 +1,83 @@
+[
+    {
+        "id": "CD-261230-7737C4",
+        "created_at": "2026-12-30T10:30:15+07:00",
+        "buyer_name": "Mbak Rina",
+        "cashier": "galihos",
+        "items": [
+            {
+                "menu_id": "M-261230-88718D",
+                "name": "Salted Caramel - 250 ml",
+                "price": 15000,
+                "qty": 2,
+                "subtotal": 30000
+            }
+        ],
+        "total": 30000,
+        "status": "paid",
+        "payment": {
+            "method": "QRIS",
+            "provider": "bank",
+            "status": "manually_verified",
+            "reference": null,
+            "qr_payload": null,
+            "verified_by": "galihos",
+            "verification_note": "Petugas memeriksa dana masuk pada aplikasi merchant/bank."
+        },
+        "paid_at": "2026-12-30T10:30:18+07:00"
+    },
+    {
+        "id": "CD-261230-EE9092",
+        "created_at": "2026-12-30T14:51:14+07:00",
+        "buyer_name": "Bu. Elfa",
+        "cashier": "galihos",
+        "items": [
+            {
+                "menu_id": "M-261230-417919",
+                "name": "Choco Hazelnut - 500 ml",
+                "price": 34000,
+                "qty": 1,
+                "subtotal": 34000
+            }
+        ],
+        "total": 34000,
+        "status": "paid",
+        "payment": {
+            "method": "QRIS",
+            "provider": "bank",
+            "status": "manually_verified",
+            "reference": null,
+            "qr_payload": null,
+            "verified_by": "galihos",
+            "verification_note": "Petugas memeriksa dana masuk pada aplikasi merchant/bank."
+        },
+        "paid_at": "2026-12-30T14:51:19+07:00"
+    },
+    {
+        "id": "CD-261230-47E4A3",
+        "created_at": "2026-12-30T14:51:33+07:00",
+        "buyer_name": "Elit",
+        "cashier": "galihos",
+        "items": [
+            {
+                "menu_id": "M-261230-63950B",
+                "name": "Matcha Latte - 250 ml",
+                "price": 19000,
+                "qty": 1,
+                "subtotal": 19000
+            }
+        ],
+        "total": 19000,
+        "status": "paid",
+        "payment": {
+            "method": "QRIS",
+            "provider": "bank",
+            "status": "manually_verified",
+            "reference": null,
+            "qr_payload": null,
+            "verified_by": "galihos",
+            "verification_note": "Petugas memeriksa dana masuk pada aplikasi merchant/bank."
+        },
+        "paid_at": "2026-12-30T14:51:36+07:00"
+    }
+]

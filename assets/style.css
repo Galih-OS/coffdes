@@ -1,0 +1,186 @@
+
+/* =========================================
+   COFFDES POS - MAIN STYLE
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f7f5;
+    color: #25332c;
+    margin: 0;
+}
+
+/* NAVBAR */
+.coff-nav {
+    background: #174b36;
+}
+
+/* CARD */
+.card,
+.menu-tile {
+    border: 1px solid #e2e9e3;
+    border-radius: 14px;
+}
+
+/* MENU TILE */
+.menu-tile {
+    background: #fff;
+    padding: 18px;
+    min-height: 125px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.menu-tile span {
+    color: #718078;
+    font-size: .85rem;
+}
+
+.menu-tile strong {
+    color: #16834c;
+    margin-top: auto;
+}
+
+.menu-tile:hover {
+    border-color: #16834c;
+    background: #f6fff8;
+}
+
+/* QRIS PAYMENT PAGE */
+.qris-image {
+    display: block;
+    width: min(100%, 430px);
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+}
+
+/* RECEIPT */
+.receipt {
+    background: #fff;
+    color: #111;
+    width: 58mm;
+    max-width: 100%;
+    padding: 5mm;
+    margin: 0 auto;
+    font-family: monospace;
+    overflow-wrap: break-word;
+}
+
+.receipt hr {
+    border: 0;
+    border-top: 1px dashed #777;
+    opacity: 1;
+    margin: 8px 0;
+}
+
+/* QRIS ON RECEIPT */
+.qris-receipt {
+    display: block;
+    width: 42mm;
+    max-width: 100%;
+    height: auto;
+    margin: 8px auto;
+    object-fit: contain;
+    background: #fff;
+}
+
+/* =========================================
+   PRINT THERMAL 58 MM
+========================================= */
+
+@media print {
+
+    @page {
+        size: 58mm auto;
+        margin: 2mm;
+    }
+
+    html,
+    body {
+        background: #fff !important;
+        color: #000 !important;
+        width: 54mm;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .coff-nav,
+    .no-print,
+    .btn,
+    nav {
+        display: none !important;
+    }
+
+    main.container {
+        width: 54mm !important;
+        max-width: 54mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .receipt {
+        width: 54mm !important;
+        max-width: 54mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        background: #fff !important;
+        color: #000 !important;
+        font-family: monospace;
+        font-size: 10px;
+    }
+
+    .receipt hr {
+        border-top: 1px dashed #000;
+        margin: 8px 0;
+    }
+
+    .qris-receipt {
+        display: block !important;
+        width: 40mm !important;
+        max-width: 40mm !important;
+        height: auto !important;
+        margin: 8px auto !important;
+        object-fit: contain;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    img {
+        break-inside: avoid;
+    }
+
+    .receipt * {
+        visibility: visible;
+    }
+}
+
+.search-box {
+    margin-bottom: 12px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.search-box input:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 2px rgba(22,163,74,.12);
+}

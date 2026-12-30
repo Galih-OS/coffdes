@@ -1,0 +1,14 @@
+[
+    {
+        "username": "galihos",
+        "name": "Administrator",
+        "role": "admin",
+        "password": "$2y$12$9tGtS17n4vnS5eCWJluNH.Yr78L1unYR3unpif6gpLPNRaPgvt/DS"
+    },
+    {
+        "username": "kasir",
+        "name": "Kasir CoffDes",
+        "role": "cashier",
+        "password": "$2y$12$ZPP5P0pLZKfZw8i4GX9Tqe0QyYqLkWWuXZUxYmXurMU6FDcIU5SqC"
+    }
+]
